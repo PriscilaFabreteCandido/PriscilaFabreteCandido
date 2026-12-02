@@ -1,4 +1,4 @@
-<h1 align="center">Oi! Priscila Fabrete Candido aqui 👋</h1>
+<h1 align="center">Oi! Priscila Fabrete Cândido aqui 👋</h1>
 
 <p align="center">
   <strong>Desenvolvedora full stack</strong> · C# / .NET · React / Next.js · AWS
